@@ -18,7 +18,7 @@ Origen: [`wrench-wagon-way`](https://github.com/torresmarcoa/wrench-wagon-way), 
 
 ## Prueba de aceptación inicial
 
-1. Conectar la app a un **proyecto Supabase de pruebas** que tenga el esquema migrado.
+1. Crear un **proyecto Supabase de pruebas distinto del proyecto de Lovable** y aplicar allí el esquema migrado. Las migraciones copiadas aún no han sido aplicadas ni verificadas contra una base nueva.
 2. Entrar con un cliente y un proveedor aprobado en dos dispositivos o sesiones diferentes.
 3. Poner al proveedor en servicio y conceder ubicación; colocar ambos dispositivos dentro del radio configurado.
 4. Crear una solicitud de prueba desde el cliente. Verificar que aparezca como pendiente para el proveedor.

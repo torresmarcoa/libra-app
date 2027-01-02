@@ -49,7 +49,7 @@ function LibraApp() {
     return (
       <View style={[styles.content, { flex: 1, justifyContent: 'center' }]}>
         <Text style={styles.heading}>Libra</Text>
-        <Text style={styles.body}>Para iniciar, configura el proyecto Supabase de pruebas en apps/mobile/.env.local siguiendo el README.</Text>
+        <Text style={styles.body}>Para iniciar, configura un proyecto Supabase de pruebas separado en apps/mobile/.env.local siguiendo el README. El proyecto actual de Lovable está bloqueado en esta fase.</Text>
       </View>
     );
   }

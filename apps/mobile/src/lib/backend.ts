@@ -6,9 +6,15 @@ import type { Database } from './database.types';
 
 const url = process.env.EXPO_PUBLIC_SUPABASE_URL;
 const key = process.env.EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
+// Proyecto utilizado por wrench-wagon-way. La app de pruebas no debe escribir en él.
+const legacyProjectHost = 'rmpvzrrgrvnswepjnpnb.supabase.co';
+const pointsToLegacyProject = (() => {
+  try { return new URL(url ?? '').hostname === legacyProjectHost; }
+  catch { return false; }
+})();
 
 export const isTestEnvironment = process.env.EXPO_PUBLIC_APP_ENV === 'development';
-export const isConfigured = Boolean(url && key && !url.includes('YOUR_PROJECT') && !key.includes('YOUR_'));
+export const isConfigured = Boolean(url && key && !url.includes('YOUR_PROJECT') && !key.includes('YOUR_') && !pointsToLegacyProject);
 
 export const backend = isConfigured
   ? createClient<Database>(url!, key!, {

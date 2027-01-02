@@ -10,7 +10,7 @@ Nueva aplicación móvil de Libra en React Native y Expo. La primera entrega mig
 
 ## Ejecutar
 
-Requiere Node.js, un proyecto Supabase **de pruebas** con el esquema de `supabase/`, y Android Studio con un emulador Android o un teléfono Android con depuración USB. Para iOS se requiere Xcode o una compilación de desarrollo compatible.
+Requiere Node.js, un proyecto Supabase **de pruebas separado del proyecto de Lovable** con el esquema de `supabase/`, y Android Studio con un emulador Android o un teléfono Android con depuración USB. Para iOS se requiere Xcode o una compilación de desarrollo compatible. El proyecto de Lovable está bloqueado en el cliente móvil para evitar escrituras accidentales durante esta fase.
 
 ```sh
 cd apps/mobile
