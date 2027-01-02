@@ -1,0 +1,25 @@
+project_id = "libra-app-local"
+
+[functions.create-service-checkout]
+verify_jwt = false
+
+[functions.capture-payment-stage]
+verify_jwt = false
+
+[functions.refund-payment-stage]
+verify_jwt = false
+
+[functions.payments-webhook]
+verify_jwt = false
+
+[functions.create-membership-checkout]
+verify_jwt = false
+
+[functions.create-portal-session]
+verify_jwt = false
+
+[functions.sync-payment-methods]
+verify_jwt = false
+
+[functions.detach-payment-method]
+verify_jwt = false
