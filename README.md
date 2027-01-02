@@ -2,6 +2,8 @@
 
 Nueva aplicación móvil de Libra en React Native y Expo. La primera entrega migra el recorrido de solicitud y atención del repositorio [wrench-wagon-way](https://github.com/torresmarcoa/wrench-wagon-way): inicio de sesión, catálogo, SOS, ubicación actual, solicitudes, aceptación por proveedor y cambios de estado. La base conserva el esquema y las funciones existentes de Supabase en `supabase/`.
 
+Si continúas el desarrollo desde otra computadora o desde otro chat, lee primero [`docs/continuidad.md`](docs/continuidad.md).
+
 ## Organización
 
 - `apps/mobile`: aplicación Android/iOS.
@@ -10,13 +12,14 @@ Nueva aplicación móvil de Libra en React Native y Expo. La primera entrega mig
 
 ## Ejecutar
 
-Requiere Node.js, un proyecto Supabase **de pruebas separado del proyecto de Lovable** con el esquema de `supabase/`, y Android Studio con un emulador Android o un teléfono Android con depuración USB. Para iOS se requiere Xcode o una compilación de desarrollo compatible. El proyecto de Lovable está bloqueado en el cliente móvil para evitar escrituras accidentales durante esta fase.
+Requiere Node.js y un proyecto Supabase **de pruebas separado del proyecto de Lovable** con el esquema de `supabase/`. Para compilar Android localmente se necesita Android Studio; con un Android físico también se puede crear una [compilación de desarrollo en la nube](https://docs.expo.dev/develop/development-builds/introduction/) e instalarla sin Android Studio. Para compilar iOS localmente se requiere Xcode. El proyecto de Lovable está bloqueado en el cliente móvil para evitar escrituras accidentales durante esta fase.
 
 ```sh
 cd apps/mobile
 npm ci
 cp .env.example .env.local
 # Completar las dos variables EXPO_PUBLIC_SUPABASE_* con los datos del proyecto de pruebas
+# Si Android Studio está instalado:
 npx expo run:android
 ```
 
